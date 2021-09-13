@@ -11,11 +11,11 @@ In the javascript file, I have used a random function. This random function sele
 * Here is the HTML code for this task.
 ![](https://github.com/tkt6g/ICP3/blob/main/Task%201/screenshots/img2.png)
 ![](https://github.com/tkt6g/ICP3/blob/main/Task%201/screenshots/img3.png)
-* Here is the stylesheet.
+* Here is the javascript code.
 ![](https://github.com/tkt6g/ICP3/blob/main/Task%201/screenshots/img4.png)
 ![](https://github.com/tkt6g/ICP3/blob/main/Task%201/screenshots/img5.png)
 ![](https://github.com/tkt6g/ICP3/blob/main/Task%201/screenshots/img6.png)
-* Here is the javascript code.
+* Here is the stylesheet.
 ![](https://github.com/tkt6g/ICP3/blob/main/Task%201/screenshots/img7.png)
 ![](https://github.com/tkt6g/ICP3/blob/main/Task%201/screenshots/img8.png)
 ## RWD task
